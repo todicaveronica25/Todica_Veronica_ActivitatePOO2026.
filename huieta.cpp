@@ -427,6 +427,8 @@ Dyson operator++(int)
     
 };
 
+
+
 class Utilizator
 {
     private:
@@ -452,6 +454,18 @@ class Utilizator
 };
 
 
+class DysonCordless : public Dyson
+{
+    private:
+        int baterie;
+        bool schimbam;
+    public:
+
+    
+
+};
+
+
 float pretFinal(const Dyson& d)
 {
 
@@ -470,4 +484,6 @@ int Dyson:: contorid=0;
 void main()
 {
 
-}
+
+
+}   
